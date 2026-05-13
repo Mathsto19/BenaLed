@@ -1,0 +1,11 @@
+BenaLed - Aplicativo Windows
+
+Esta pasta e destinada ao executavel BenaLed.exe quando a versao empacotada for gerada.
+
+Se o executavel ainda nao estiver aqui, execute pelo codigo fonte:
+
+1. Abra o terminal em ..\Codigo Fonte
+2. Rode: python -m pip install -r requirements.txt
+3. Rode: python BenaLed.py
+
+Manual completo: README.md
