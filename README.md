@@ -163,7 +163,6 @@ Este projeto foi desenvolvido na UTFPR com apoio das instituicoes:
 
 - CNPq
 - CAPES
-- InfantID
 - UTFPR - Campus Pato Branco
 
 ---
